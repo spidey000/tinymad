@@ -10,3 +10,6 @@
 - [ ] Extras: replay (sujeto a permisos), vuelos origen/destino, modo TV, transporte terrestre.
 
 Validación fase 1: pruebas E2E y captura automatizadas añadidas; aprobación supeditada a CI verde, revisión de capturas y lockfile versionado.
+
+## Reordenación
+Primero motor de vuelos, validación de datos reales, enriquecimiento, meteorología y geometría aeronáutica. Desarrollo visual congelado hasta nueva autorización.
