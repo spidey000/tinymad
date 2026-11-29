@@ -14,3 +14,6 @@ Node.js 22: `npm install`, `npm run dev`, `npm test`, `npm run build`. La geomet
 - [Fuentes e investigación](docs/SOURCES.md)
 - [Hoja de ruta](docs/ROADMAP.md)
 - [Registro de trabajo](docs/WORKLOG.md)
+
+## Prioridad actual
+Motor aeronáutico independiente de la interfaz: [documentación](docs/FLIGHT_ENGINE.md). Desarrollo visual congelado.
