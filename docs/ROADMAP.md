@@ -8,3 +8,5 @@
 - [ ] Fase 5: meteorología, iluminación, modo radar y superficie; configuración y pista inferidas con indicador de confianza.
 - [ ] Fase 6: optimización, validación Chromium móvil/escritorio, revisión legal y despliegue.
 - [ ] Extras: replay (sujeto a permisos), vuelos origen/destino, modo TV, transporte terrestre.
+
+Validación fase 1: pruebas E2E y captura automatizadas añadidas; aprobación supeditada a CI verde, revisión de capturas y lockfile versionado.
