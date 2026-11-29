@@ -8,3 +8,5 @@
 - Respetar límites API, utilizar caché compartida, backoff y manejo de datos obsoletos.
 - Preferir TypeScript estricto, módulos desacoplados, pruebas unitarias y validación visual en Chromium. Documentar pruebas realmente ejecutadas y fallos.
 - Commits descriptivos; no sobrescribir trabajo ajeno ni hacer force push. Revisar cambios antes de publicar.
+
+- Prioridad explícita del usuario: congelar interfaz visual y desarrollar primero el motor aeronáutico independiente. No modificar UI ni desplegar nuevos cambios visuales.
