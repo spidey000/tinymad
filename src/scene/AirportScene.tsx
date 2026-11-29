@@ -1,0 +1,6 @@
+import {Canvas} from '@react-three/fiber';
+import {OrbitControls} from '@react-three/drei';
+import {runways} from '../airport/layout';
+import {Aircraft} from '../aircraft/Aircraft';
+import {demoProvider} from '../services/traffic';
+export function AirportScene({traffic}:{traffic:boolean}){return <Canvas shadows dpr={[1,1.5]} camera={{position:[6500,6500,7500],near:10,far:50000,fov:45}}><color attach='background' args={['#c4d9df']}/><ambientLight intensity={1.6}/><directionalLight position={[-3000,6000,2000]} intensity={2}/><mesh rotation={[-Math.PI/2,0,0]}><planeGeometry args={[18000,18000]}/><meshStandardMaterial color='#a7b88d'/></mesh>{runways.map(r=><group key={r.name} position={[r.x,2,r.z]} rotation={[0,r.angle,0]}><mesh><boxGeometry args={[60,4,r.length]}/><meshStandardMaterial color='#44494d'/></mesh>{Array.from({length:Math.floor(r.length/100)-1},(_,i)=><mesh key={i} position={[0,3,-r.length/2+100*(i+1)]}><boxGeometry args={[2,1,35]}/><meshStandardMaterial color='white'/></mesh>)}</group>)}{traffic&&Array.from({length:7},(_,i)=><Aircraft key={i} index={i} provider={demoProvider}/>)}<OrbitControls minDistance={500} maxDistance={22000} maxPolarAngle={Math.PI/2-0.03} makeDefault/></Canvas>}
