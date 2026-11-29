@@ -12,3 +12,8 @@
 - Añadidas dos pruebas unitarias y GitHub Actions para instalar, probar y compilar.
 - No se ha verificado todavía la compilación ni Chromium; no hay lockfile ni despliegue.
 - Documentación ADSB.fi confirma v3 y límite 1/s; intento de consultar endpoint LEMD fallido por inaccesibilidad desde herramienta web. Tráfico real desactivado hasta verificar fuente y permisos.
+
+## Validación fase 1
+- Añadidos tests Chromium escritorio y móvil, captura de escena, detección de errores JS y control de tráfico.
+- CI instala Chromium y publica capturas y lockfile generado. Pendiente incorporar lockfile verificado al repositorio y cambiar a npm ci.
+- Clonado local bloqueado por DNS; no se afirma ejecución local ni éxito CI hasta obtener resultados.
