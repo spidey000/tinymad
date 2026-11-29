@@ -22,3 +22,5 @@ Rendimiento: instancing, LOD, reutilización de geometrías y texturas, pruebas 
 
 ## Implementación inicial
 Vite, React Three Fiber, OrbitControls y proveedor sintético síncrono. La geometría es provisional y el proveedor real requerirá un adaptador de snapshots asíncrono. CI creada; falta verificar ejecución y generar lockfile.
+
+Motor independiente en src/flight, sin dependencias de React ni Three.js. Véase FLIGHT_ENGINE.md.

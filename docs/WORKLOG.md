@@ -17,3 +17,6 @@
 - Añadidos tests Chromium escritorio y móvil, captura de escena, detección de errores JS y control de tráfico.
 - CI instala Chromium y publica capturas y lockfile generado. Pendiente incorporar lockfile verificado al repositorio y cambiar a npm ci.
 - Clonado local bloqueado por DNS; no se afirma ejecución local ni éxito CI hasta obtener resultados.
+
+## Motor aeronáutico
+Creados tipos, normalizador ADS-B, proveedor, caché local, geodesia, seguimiento y cinco tests. No se ha activado tráfico público ni modificado la interfaz. Pruebas pendientes de CI; datos reales no verificados.
