@@ -6,8 +6,9 @@
   "scripts": {
     "dev": "vite",
     "build": "tsc --noEmit && vite build",
-    "test": "vitest run",
-    "preview": "vite preview"
+    "test": "vitest run src",
+    "preview": "vite preview",
+    "test:e2e": "playwright test"
   },
   "dependencies": {
     "react": "18.3.1",
@@ -22,6 +23,7 @@
     "@types/three": "0.170.0",
     "typescript": "5.7.3",
     "vite": "6.0.11",
-    "vitest": "3.0.5"
+    "vitest": "3.0.5",
+    "@playwright/test": "1.51.1"
   }
 }
