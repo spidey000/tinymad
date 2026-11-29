@@ -18,3 +18,6 @@ Campos candidatos: hex, flight, lat, lon, alt_baro, alt_geom, gs, track, true_he
 
 ## Investigación pendiente
 Inspeccionar HTML, bundles públicos y solicitudes de TinySFO sin eludir controles; identificar bibliotecas y recursos y sus licencias. Localizar fuentes de ATIS, vuelos, modelos GLB, libreas y cobertura de superficie. No afirmar disponibilidad de audio ATC ni feeds oficiales sin evidencia.
+
+## Comprobación posterior
+La documentación oficial https://github.com/adsbfi/opendata confirma v3 geográfico y límite 1/s. El endpoint LEMD no fue accesible desde la herramienta web; no se ha confirmado respuesta ni cobertura.
